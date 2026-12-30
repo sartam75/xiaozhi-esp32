@@ -694,6 +694,9 @@ choice BOARD_TYPE
     config BOARD_TYPE_ZHENGCHEN_CAM
         bool "Zhengchen AI Camera Wi-Fi (征辰科技)"
         depends on IDF_TARGET_ESP32S3
+    config BOARD_TYPE_ES3C40P
+        bool "LCDWIKI ES3C40P (4.0 inch ST7796)"
+        depends on IDF_TARGET_ESP32S3
 endchoice
 
 config RESPEAKER_I2S_EXTERNAL_CLOCK_48K
